@@ -25,8 +25,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Telepath",
-            url: "https://github.com/AppTelepath/AppTelepath-iOS/releases/download/3.8.1/Telepath-3.8.1.zip",
-            checksum: "566d5330cbbdc556705e9baaf9199e494df2d1f775a73bedd7e9777540bfecc0"
+            url: "https://github.com/AppTelepath/AppTelepath-iOS/releases/download/3.8.2/Telepath-3.8.2.zip",
+            checksum: "775785eaa9b799b7ff47721375a73d5ecc48175f22aeb070700f8182196acdcb"
         ),
         // 资源必须由**普通 target** 交付：binaryTarget 不能声明 resources，
         // 而悬浮球图标与本地化都在 TelepathResources.bundle 里。

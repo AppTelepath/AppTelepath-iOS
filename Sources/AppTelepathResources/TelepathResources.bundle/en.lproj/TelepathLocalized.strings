@@ -126,3 +126,6 @@
 "网络不通,稍后再试一次" = "No connection — try again in a moment";
 "知道了" = "OK";
 "只保留最近提交的这些,更早的不再列出" = "Only your most recent reports are kept — older ones are no longer listed";
+
+"实时调试已暂停" = "Live debugging paused";
+"工作区本月流量已用尽，实时调试已暂停。每月 1 日 UTC 00:00 重置，升级至有剩余额度的套餐也可恢复。" = "This workspace has used its monthly traffic allowance. Live debugging resumes when the quota resets on the first of the month at 00:00 UTC, or after an upgrade with available traffic.";
