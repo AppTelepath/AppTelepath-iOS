@@ -2,7 +2,7 @@
 
 **Remote debugging for iOS apps, built for AI coding agents.**
 
-[![CocoaPods](https://img.shields.io/cocoapods/v/AppTelepath.svg?label=pod&color=0a84ff)](https://cocoapods.org/pods/AppTelepath)
+[![Release](https://img.shields.io/github/v/release/AppTelepath/AppTelepath-iOS?color=0a84ff)](https://github.com/AppTelepath/AppTelepath-iOS/releases)
 [![Platform](https://img.shields.io/cocoapods/p/AppTelepath.svg?color=555)](https://cocoapods.org/pods/AppTelepath)
 [![iOS 13+](https://img.shields.io/badge/iOS-13%2B-555)](https://apptelepath.com/)
 [![License](https://img.shields.io/badge/license-Commercial-555)](LICENSE)
@@ -17,10 +17,10 @@ Add the SDK to a debug build, and an AI coding agent can inspect the running app
 source 'https://github.com/AppTelepath/AppTelepath-iOS.git'
 source 'https://cdn.cocoapods.org/'
 
-pod 'AppTelepath', '~> 3.8.1', :configurations => ['Debug']
+pod 'AppTelepath', '~> 3.8.2', :configurations => ['Debug']
 ```
 
-Version 3.8.1 is available from this public spec source. CocoaPods Trunk indexing is pending after upstream submission and network errors; the published archive and checksum are unchanged.
+Include this public Specs source for version 3.8.2 and later. [CocoaPods Trunk is read-only](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) and no longer accepts new versions.
 
 The original pod name, `Telepath`, is available from the same source. Both names install the same binary — pick one, do not add both. Either way the import is unchanged:
 
