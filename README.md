@@ -17,7 +17,7 @@ Add the SDK to a debug build, and an AI coding agent can inspect the running app
 source 'https://github.com/AppTelepath/AppTelepath-iOS.git'
 source 'https://cdn.cocoapods.org/'
 
-pod 'AppTelepath', '~> 3.8.3', :configurations => ['Debug']
+pod 'AppTelepath', '~> 3.9.0', :configurations => ['Debug']
 ```
 
 Include this public Specs source for version 3.8.2 and later. [CocoaPods Trunk is read-only](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) and no longer accepts new versions.
