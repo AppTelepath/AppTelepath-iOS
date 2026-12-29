@@ -34,7 +34,7 @@
 "摇动设备打开反馈" = "Agita el dispositivo para informar";
 "已关闭，长按悬浮球仍可反馈" = "Desactivado: mantén pulsado el botón flotante";
 "远程可以删文件、改数据" = "Se pueden borrar archivos y modificar datos";
-"只读。点击与输入仍可用" = "Solo lectura. Tocar y escribir sí funciona";
+"只读。已禁用远程点击与输入" = "Solo lectura. No se puede tocar ni escribir a distancia.";
 "控制台地址已复制" = "URL de la consola copiada";
 "已开启" = "Activado";
 "已关闭" = "Desactivado";

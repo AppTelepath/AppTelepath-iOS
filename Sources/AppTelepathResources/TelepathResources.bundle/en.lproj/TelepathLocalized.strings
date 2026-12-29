@@ -34,7 +34,7 @@
 "摇动设备打开反馈" = "Shake the device to report";
 "已关闭，长按悬浮球仍可反馈" = "Off — long-press the floating button to report";
 "远程可以删文件、改数据" = "Remote can delete files and modify data";
-"只读。点击与输入仍可用" = "Read-only. Tap and text input still work";
+"只读。已禁用远程点击与输入" = "Read-only. Remote taps and text input are disabled.";
 "控制台地址已复制" = "Console URL copied";
 "已开启" = "On";
 "已关闭" = "Off";

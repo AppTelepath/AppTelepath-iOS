@@ -34,7 +34,7 @@
 "摇动设备打开反馈" = "Gerät schütteln, um Feedback zu geben";
 "已关闭，长按悬浮球仍可反馈" = "Aus – schwebende Taste lange drücken";
 "远程可以删文件、改数据" = "Dateien löschen und Daten ändern möglich";
-"只读。点击与输入仍可用" = "Nur Lesen. Tippen und Eingabe funktionieren";
+"只读。已禁用远程点击与输入" = "Nur Lesen. Tippen und Texteingabe per Fernzugriff sind deaktiviert.";
 "控制台地址已复制" = "Konsolen-URL kopiert";
 "已开启" = "Ein";
 "已关闭" = "Aus";
