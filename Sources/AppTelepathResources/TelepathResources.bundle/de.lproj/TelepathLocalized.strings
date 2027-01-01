@@ -129,6 +129,7 @@
 "你" = "Du";
 "你（重新打开）" = "Von dir erneut geöffnet";
 "未读" = "Ungelesen";
+"全部已读" = "Alle als gelesen markieren";
 "展开" = "Einblenden";
 "收起" = "Einklappen";
 "%lu 个附件" = "Anhänge: %lu";

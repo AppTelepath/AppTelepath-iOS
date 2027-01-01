@@ -129,6 +129,7 @@
 "你" = "You";
 "你（重新打开）" = "You reopened";
 "未读" = "Unread";
+"全部已读" = "Mark all read";
 "展开" = "Expand";
 "收起" = "Collapse";
 "%lu 个附件" = "Attachments: %lu";

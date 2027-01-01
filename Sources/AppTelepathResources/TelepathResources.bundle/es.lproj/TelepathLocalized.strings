@@ -129,6 +129,7 @@
 "你" = "Tú";
 "你（重新打开）" = "Reabriste el informe";
 "未读" = "Sin leer";
+"全部已读" = "Marcar todo como leído";
 "展开" = "Expandir";
 "收起" = "Contraer";
 "%lu 个附件" = "Adjuntos: %lu";

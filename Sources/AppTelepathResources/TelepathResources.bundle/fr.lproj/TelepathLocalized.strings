@@ -129,6 +129,7 @@
 "你" = "Vous";
 "你（重新打开）" = "Rouvert par vous";
 "未读" = "Non lu";
+"全部已读" = "Tout marquer comme lu";
 "展开" = "Développer";
 "收起" = "Réduire";
 "%lu 个附件" = "Pièces jointes : %lu";

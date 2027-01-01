@@ -129,6 +129,7 @@
 "你" = "Você";
 "你（重新打开）" = "Você reabriu";
 "未读" = "Não lido";
+"全部已读" = "Marcar tudo como lido";
 "展开" = "Expandir";
 "收起" = "Recolher";
 "%lu 个附件" = "Anexos: %lu";
